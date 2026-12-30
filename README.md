@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Monitoreo Climático Forestal - INAB" width="100%">
+  <img src="./assets/banner.jpg" alt="AstrOnium — Monitoreo Climático Forestal - INAB" width="100%">
 </p>
 
-<h1 align="center">Sistema de Monitoreo Climático Forestal</h1>
+<h1 align="center">AstrOnium · Sistema de Monitoreo Climático Forestal</h1>
 
 <p align="center">
   <strong>Coordinación de Sistemas de Información Geográfica (SIG-INAB)</strong><br>
-  <em>Instituto Nacional de Bosques de Guatemala</em>
+  <em>Instituto Nacional de Bosques de Guatemala · Metodología Científica, Procesamiento y Metadatos</em>
 </p>
 
 <p align="center">
@@ -17,25 +17,25 @@
     <img src="https://img.shields.io/badge/Geoportal_SIG-sig.inab.gob.gt-059669?style=for-the-badge&logo=esri&logoColor=white" alt="Geoportal SIG INAB">
   </a>
   <a href="./LICENSE">
-    <img src="https://img.shields.io/badge/Licencia-MIT-f59e0b?style=for-the-badge" alt="Licencia">
+    <img src="https://img.shields.io/badge/Licencia-MIT_%2B_CC--BY_4.0-f59e0b?style=for-the-badge" alt="Licencia">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.python.org/" target="_blank"><img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
-  <a href="https://developers.google.com/earth-engine" target="_blank"><img src="https://img.shields.io/badge/Google_Earth_Engine-GEE_API-4285F4?style=flat-square&logo=google&logoColor=white" alt="GEE"></a>
-  <a href="https://leafletjs.com/" target="_blank"><img src="https://img.shields.io/badge/Leaflet-1.9.4-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet"></a>
-  <a href="https://esri.github.io/esri-leaflet/" target="_blank"><img src="https://img.shields.io/badge/Esri_Leaflet-3.0.10-0079C1?style=flat-square&logo=esri&logoColor=white" alt="Esri Leaflet"></a>
-  <a href="https://github.com/onursimsek/leaflet-velocity" target="_blank"><img src="https://img.shields.io/badge/Leaflet_Velocity-Partículas_Viento-0284C7?style=flat-square" alt="Leaflet Velocity"></a>
-  <a href="https://requests.readthedocs.io/" target="_blank"><img src="https://img.shields.io/badge/Requests-HTTP_ETL-orange?style=flat-square" alt="Requests"></a>
-  <a href="https://www.geopackage.org/" target="_blank"><img src="https://img.shields.io/badge/OGC_GeoPackage-Vector_%26_Tablas-48762B?style=flat-square" alt="GeoPackage"></a>
+  <a href="https://www.python.org/" target="_blank"><img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://maplibre.org/" target="_blank"><img src="https://img.shields.io/badge/MapLibre_GL_JS-5_WebGL-396CB2?style=flat-square" alt="MapLibre GL JS"></a>
+  <a href="https://protomaps.com/docs/pmtiles" target="_blank"><img src="https://img.shields.io/badge/PMTiles-Vectores_Cloud--Native-0284C7?style=flat-square" alt="PMTiles"></a>
+  <a href="https://www.cogeo.org/" target="_blank"><img src="https://img.shields.io/badge/COG-GeoTIFF_250m_GTM-15803d?style=flat-square" alt="Cloud-Optimized GeoTIFF"></a>
+  <a href="https://developers.cloudflare.com/r2/" target="_blank"><img src="https://img.shields.io/badge/Cloudflare-R2_%26_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare R2 & Workers"></a>
+  <a href="https://rasterio.readthedocs.io/" target="_blank"><img src="https://img.shields.io/badge/Rasterio_%26_SciPy-Geoespacial-48762B?style=flat-square" alt="Rasterio y SciPy"></a>
+  <a href="./metadatos/README.md"><img src="https://img.shields.io/badge/Metadatos-ISO_19115_(34_Capas)-6366f1?style=flat-square" alt="ISO 19115"></a>
 </p>
 
 ---
 
 ## Red de Cooperación y Proveedores de Datos
 
-El sistema consolida observaciones meteorológicas terrestres en tiempo real, modelos climáticos globales y sensores remotos orbitales, integrando las siguientes instituciones y fuentes:
+El sistema consolida observaciones meteorológicas terrestres en tiempo real, modelos climáticos regionales y globales, y sensores remotos orbitales, integrando las siguientes instituciones y fuentes científicas (100% *open source*, sin cuotas de Google Earth Engine):
 
 ### 🇬🇹 Instituciones Estatales y Redes Nacionales
 <table align="center" width="100%">
@@ -44,14 +44,14 @@ El sistema consolida observaciones meteorológicas terrestres en tiempo real, mo
       <a href="https://inab.gob.gt/" target="_blank">
         <img src="./assets/logos/inab.png" height="65" alt="Instituto Nacional de Bosques (INAB)"><br><br>
         <strong>Instituto Nacional de Bosques (INAB)</strong><br>
-        <sub>Portal Institucional Oficial</sub>
+        <sub>Portal Institucional Oficial y Capas Forestales</sub>
       </a>
     </td>
     <td align="center" width="33%" valign="top">
       <a href="https://insivumeh.gob.gt/" target="_blank">
         <img src="./assets/logos/insivumeh.png" height="65" alt="INSIVUMEH"><br><br>
         <strong>INSIVUMEH</strong><br>
-        <sub>Red Meteorológica, Mareas y Pronósticos Oficiales</sub>
+        <sub>WRF 4 km, Saturación de Suelo ASMU/ASML y Mareas</sub>
       </a>
     </td>
     <td align="center" width="33%" valign="top">
@@ -64,42 +64,37 @@ El sistema consolida observaciones meteorológicas terrestres en tiempo real, mo
   </tr>
 </table>
 
+<sub>*En los procesos internos de calibración física y validación estadística (LOOCV) también se integran observaciones depuradas bajo estándar OMM-488 de la red privada REDMET del **Instituto Privado de Investigación sobre Cambio Climático (ICC)**; por políticas de confidencialidad, sus registros individuales no se publican en este repositorio.*</sub>
+
 ### 🌐 Proveedores Globales de Datos Satelitales y Modelación Atmosférica
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="20%" valign="top">
+    <td align="center" width="25%" valign="top">
       <a href="https://www.ecmwf.int/" target="_blank">
         <img src="./assets/logos/ecmwf.svg" height="42" alt="ECMWF"><br><br>
         <strong>ECMWF</strong><br>
-        <sub>Reanálisis ERA5 y Modelo Global IFS</sub>
+        <sub>IFS Open Data (0–72 h) y Reanálisis ERA5-Land</sub>
       </a>
     </td>
-    <td align="center" width="20%" valign="top">
+    <td align="center" width="25%" valign="top">
       <a href="https://www.noaa.gov/" target="_blank">
         <img src="./assets/logos/noaa.png" height="48" alt="NOAA"><br><br>
-        <strong>NOAA</strong><br>
-        <sub>Satélites GOES & nowCOAST Radar/Nube</sub>
+        <strong>NOAA / NASA</strong><br>
+        <sub>GHRSST MUR (SSTA), NASA POWER y Ciclones NHC</sub>
       </a>
     </td>
-    <td align="center" width="20%" valign="top">
+    <td align="center" width="25%" valign="top">
       <a href="https://www.chc.ucsb.edu/data/chirps" target="_blank">
         <img src="./assets/logos/chirps.png" height="42" alt="CHIRPS UCSB"><br><br>
         <strong>CHIRPS / UCSB</strong><br>
-        <sub>Precipitación Diaria y Anomalías Pluviométricas</sub>
+        <sub>Precipitación Diaria y Climatológica v3.0 (~5 km)</sub>
       </a>
     </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://sentinels.copernicus.eu/web/sentinel/missions/sentinel-5p" target="_blank">
-        <img src="./assets/logos/copernicus.svg" height="42" alt="Copernicus Sentinel-5P"><br><br>
-        <strong>Copernicus S-5P</strong><br>
-        <sub>Química Atmosférica, Monóxido y Aerosoles ESA</sub>
-      </a>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://earthengine.google.com/" target="_blank">
-        <img src="./assets/logos/google-earth-engine.png" height="42" alt="Google Earth Engine"><br><br>
-        <strong>Earth Engine</strong><br>
-        <sub>Cómputo en la Nube y Generación de Teselas</sub>
+    <td align="center" width="25%" valign="top">
+      <a href="https://sentinels.copernicus.eu/" target="_blank">
+        <img src="./assets/logos/copernicus.svg" height="42" alt="Copernicus"><br><br>
+        <strong>Copernicus</strong><br>
+        <sub>Sentinel-3 OLCI (NDVI) y CAMS (PM2.5)</sub>
       </a>
     </td>
   </tr>
@@ -109,125 +104,129 @@ El sistema consolida observaciones meteorológicas terrestres en tiempo real, mo
 
 ## Acerca del Sistema
 
-El **Sistema de Monitoreo Climático Forestal** ha sido desarrollado por la **Coordinación de Sistemas de Información Geográfica del INAB** con el propósito de proveer una infraestructura científica y abierta para el seguimiento continuo de variables meteorológicas críticas sobre la cobertura forestal de Guatemala.
+**AstrOnium — Sistema de Monitoreo Climático Forestal** es una plataforma desarrollada por la **Coordinación de Sistemas de Información Geográfica (SIG-INAB)** para el seguimiento continuo, calibrado y reproducible de variables meteorológicas, climatológicas y de susceptibilidad forestal sobre la cobertura boscosa de Guatemala, armonizadas en una malla nacional de **250 m** (proyección oficial **GTM IGN**).
 
-Inspirado en los estándares internacionales de plataformas climáticas (como el [C3S Atlas de Copernicus/ECMWF](https://atlas.climate.copernicus.eu)), el sistema implementa principios de **transparencia, reproducibilidad y principios FAIR** (*Findability, Accessibility, Interoperability, and Reusability*). La información espacial alimenta directamente los tableros analíticos y dashboards de **ArcGIS** del INAB para:
+Inspirado en estándares internacionales como el [C3S Atlas de Copernicus/ECMWF](https://atlas.climate.copernicus.eu) y las guías de la **OMM (WMO-No. 1203 / 1090 / 488)**, el sistema aplica principios **FAIR** (*Findability, Accessibility, Interoperability, and Reusability*) y alimenta los visores integrados en **ArcGIS Experience Builder** sin sobrecargar la infraestructura institucional:
 
-* **Gestión del Riesgo y Prevención de Incendios Forestales**: Monitoreo de anomalías térmicas, índices de sequía y vectores de viento.
-* **Seguimiento de Incentivos Forestales (PINPEP / PROBOSQUE)**: Evaluación del impacto de episodios meteorológicos extremos sobre proyectos forestales adjudicados.
-* **Alertas Tempranas y Salud del Ecosistema**: Análisis de estrés hídrico mediante series de precipitación (CHIRPS) y calidad del aire / dispersión de humo (Copernicus Sentinel-5P).
+* **Gestión del Riesgo y Susceptibilidad Quincenal (WRF INSIVUMEH 250 m)**: Evaluación de incendios forestales (adaptación SPPIF CONAFOR), sequía (CDI-WRF + SPEI-3), deslizamientos en zonas forestales, heladas e índice integrado multi-amenaza (IAF).
+* **Seguimiento de Incentivos (PINPEP / PROBOSQUE / PINFOR) y Obligaciones de Repoblación**: Análisis territorial de exposición climática en las 343 unidades Municipio × Subregión INAB y regiones REDD+, protegiendo estrictamente datos personales (PII).
+* **Climatología Operativa y Monitoreo Diario**: Balance hídrico climático FAO-56 Penman-Monteith, índices de Gaussen, De Martonne, CDD, SPI/SPEI, anomalía térmica terrestre (LST), calidad del aire (PM2.5 calibrado con DEM) y pronóstico puntual a 72 h y 7 días.
+
+> **Nota sobre este repositorio público:** `AstrOnium-Metodologia` publica únicamente los **4 scripts científicos de procesamiento, calibración y validación**, las **34 fichas de metadatos ISO 19115 en Markdown/JSON** y las métricas agregadas de validación. Los flujos internos de infraestructura, credenciales, cosecha privada de estaciones y el frontend desplegado operan desde el repositorio institucional privado `AstrOnium-Core`. Las URLs internas se sustituyen por marcadores genéricos (`<ARCGIS_ENTERPRISE_HOST>`).
 
 ---
 
 ## Estructura del Repositorio
 
-La arquitectura del repositorio está organizada de forma modular para garantizar la interoperabilidad entre los procesos de ingesta de datos, los flujos de integración continua y el visor cartográfico:
-
 | Directorio / Archivo | Descripción |
 | :------------------- | :---------- |
-| [`.github/workflows/`](./.github/workflows) | Flujos de GitHub Actions para ejecución automática bidiaria (`daily_update.yml`). |
-| [`scripts/`](./scripts) | Scripts automatizados en Python para ingesta satelital en GEE y recolección concurrente de estaciones terrestres (`update_daily_gee.py`, `harvest_anacafe_daily.py`). |
-| [`skills/`](./skills) | Habilidades y playbooks técnicos de IA integrados para teledetección, rendimiento de código, CI/CD y diseño cartográfico. |
-| [`assets/logos/`](./assets/logos) | Identidad visual de instituciones nacionales e internacionales optimizadas con alto contraste para modo oscuro. |
-| [`assets/banner.jpg`](./assets/banner.jpg) | Imagen de cabecera que representa la cobertura climática satelital y dinámica atmosférica de la región. |
-| [`index.html`](./index.html) | Módulo Web GIS interactivo de visualización geoespacial. |
-| [`inab-interactivo-tierra.html`](./inab-interactivo-tierra.html) | Módulo dinámico interactivo con simulación de partículas de la Tierra y constelaciones de monitoreo orbital. |
+| [`scripts/`](./scripts) | Scripts científicos de procesamiento, calibración topoclimática y validación estadística:<br>• `update_daily_monitoring.py` — Monitoreo diario (ECMWF IFS, CHIRPS v3.0, ERA5-Land, CAMS, Sentinel-3)<br>• `update_monthly_climatology.py` — Climatología mensual OMM-1203, FAO-56, BHC, Gaussen, De Martonne, CDD y SPI/SPEI<br>• `update_insivumeh_susceptibilidad.py` — Susceptibilidad quincenal WRF INSIVUMEH 250 m (Diagnóstico y Perspectiva 15 días)<br>• `validate_layers_accuracy.py` — Validación estadística espacial (`R²`, `RMSE`, `MAE`, `PBIAS`, `NSE`) |
+| [`metadatos/`](./metadatos) | Catálogo completo de **34 fichas técnicas bajo estándar ISO 19115** en formato Markdown liviano (`01_*.md` … `34_*.md`), índice [`README.md`](./metadatos/README.md) y archivo estructurado [`layer_docs.json`](./metadatos/layer_docs.json). |
+| [`validacion/`](./validacion) | Métricas agregadas de precisión y resumen climatológico (`validacion_monitoreo_diario.json`, `resumen_climatologia_omm.json`), sin datos individuales de estaciones privadas. |
+| [`assets/`](./assets) | Imagen de cabecera (`banner.jpg`) y logotipos institucionales de proveedores públicos (`logos/`). |
+| [`requirements.txt`](./requirements.txt) | Dependencias científicas en Python para reproducir los cálculos localmente. |
+| [`LICENSE`](./LICENSE) | Licencia MIT para código fuente y CC-BY 4.0 para documentación y fichas de metadatos. |
 
 ---
 
 ## Flujo de Procesamiento Automatizado
 
+La operación completa del sistema se ejecuta de forma autónoma mediante **GitHub Actions** sobre infraestructura *cloud-native* (el procesamiento, las credenciales y los visores residen en el repositorio privado, y únicamente se publican artefactos optimizados hacia la nube y respaldo institucional):
+
 ```mermaid
 flowchart LR
-    subgraph Fuentes["📡 Ingesta de Datos"]
-        GEE["Google Earth Engine<br/>(ECMWF · CHIRPS · S-5P)"]
-        ANA["Red Meteorológica<br/>ANACAFE API"]
-        ARC["ArcGIS Enterprise<br/>(Capas Forestales INAB)"]
+    subgraph Fuentes["📡 Fuentes Climáticas y Terrestres"]
+        OPEN["ECMWF IFS · CHIRPS v3.0<br/>ERA5-Land · CAMS · Sentinel-3<br/>NASA POWER · GHRSST MUR"]
+        WRF["INSIVUMEH WRF 4 km<br/>ASMU / ASML (ownCloud)"]
+        EST["Redes de Estaciones<br/>ANACAFE + ICC (QC OMM-488)"]
+        ARC["ArcGIS Enterprise<br/>(Capas INAB · 1 vez/mes)"]
     end
 
     subgraph CI["⚙️ Automatización (GitHub Actions)"]
-        Cron["Cron Bidiario<br/>(09:00 & 21:00 UTC)"]
-        PyGEE["update_daily_gee.py"]
-        PyHarvest["harvest_anacafe_daily.py"]
+        H_ANA["Cosecha ANACAFE<br/>(06:15 UTC diario)"]
+        H_ICC["Cosecha ICC Privada<br/>(08:30 UTC diario)"]
+        DAILY["Monitoreo Diario<br/>(09:00 & 21:00 UTC)"]
+        CLIM["Climatología Mensual<br/>(10:30 UTC · días 3 y 18)"]
+        SUSC["Susceptibilidad WRF<br/>(11:00 UTC · días 1 y 16)"]
+        PMT["Sincronización PMTiles<br/>(08:00 UTC · días 28–31)"]
     end
 
-    subgraph Salida["🗺️ Capas & Integración"]
-        Tiles["Teselas XYZ Climáticas<br/>Recorte Buffer 1 km"]
-        Vect["GeoJSON & GeoPackage (.gpkg)<br/>Respaldo ownCloud"]
-        ArcGIS["Dashboard ArcGIS & Geoportal<br/>(Visualización Operativa)"]
+    subgraph Salida["☁️ Distribución & Respaldo"]
+        R2["Cloudflare R2<br/>(COG 250 m · PNG/_u16 · PMTiles · .zip ISO 19115)"]
+        OC["ownCloud Institucional<br/>(CSVs · GTM 250 m · Gráficos · PDFs)"]
+        WEB["Cloudflare Workers<br/>(MapLibre GL JS 5 · WebGL)"]
+        EXB["ArcGIS Experience Builder<br/>(sig.inab.gob.gt · frame-ancestors)"]
     end
 
-    Cron --> PyGEE
-    Cron --> PyHarvest
-    GEE --> PyGEE
-    ANA --> PyHarvest
-    ARC --> ArcGIS
-    PyGEE --> Tiles
-    PyHarvest --> Vect
-    Tiles --> ArcGIS
-    Vect --> ArcGIS
+    EST --> H_ANA --> DAILY
+    EST --> H_ICC --> DAILY
+    OPEN --> DAILY --> R2
+    OPEN --> CLIM --> R2
+    WRF --> SUSC --> R2
+    ARC --> PMT --> R2
+    DAILY --> OC
+    CLIM --> OC
+    SUSC --> OC
+    R2 --> WEB --> EXB
 ```
 
-1. **Planificación Automatizada**: GitHub Actions activa dos veces al día (`0 9,21 * * *`) el pipeline de actualización sin intervención manual.
-2. **Procesamiento Orbital**: `update_daily_gee.py` se autentica con Google Earth Engine, filtra las imágenes más recientes de precipitación, temperatura y viento, genera las URL de teselas raster y las recorta al buffer oficial de 1 km de la República de Guatemala.
-3. **Cosecha de Estaciones Terrestres**: `harvest_anacafe_daily.py` extrae en paralelo las lecturas de estaciones activas, calcula anomalías térmicas y acumulación pluviométrica, generando capas vectoriales estándar GeoJSON y GeoPackage (`.gpkg`).
-4. **Alimentación al Dashboard ArcGIS**: Las nuevas capas, métricas y teselas se sincronizan para nutrir el tablero de control principal en ArcGIS y el geoportal institucional.
+1. **Cosecha y Control de Calidad de Estaciones (diaria)**: Se recopilan observaciones de las redes ANACAFE (`06:15 UTC`) e ICC privado (`08:30 UTC`), depuradas bajo estándar **OMM-488 / OMM-1203** en dos niveles (errores físicos de sensor y consistencia espacial) sin perder eventos extremos reales.
+2. **Monitoreo Diario 250 m (`09:00` y `21:00 UTC`)**: `update_daily_monitoring.py` integra ECMWF IFS (`Hoy`, `+24h`, `+48h`, `+72h`), CHIRPS v3.0, ERA5-Land, CAMS (PM2.5) y Sentinel-3 OLCI (NDVI), aplica corrección adiabática/orográfica con el DEM 20 m (IGN) y calibración residual con estaciones.
+3. **Climatología Forestal Mensual (`10:30 UTC`, días 3 y 18)**: `update_monthly_climatology.py` calcula normales OMM (1991–2020), ET₀ Penman-Monteith FAO-56, balance hídrico, Gaussen, De Martonne, días secos consecutivos (CDD), SPI/SPEI y anomalía térmica terrestre (LST).
+4. **Susceptibilidad Quincenal WRF (`11:00 UTC`, días 1 y 16)**: `update_insivumeh_susceptibilidad.py` procesa las salidas WRF de 15 días de diagnóstico y 15 de perspectiva, calibra lluvia mediante Regresión-Kriging adaptativa y genera los índices de susceptibilidad, tablas estadísticas, gráficos en alta resolución (300 DPI), mapas limpios y boletín/informes PDF en ownCloud.
+5. **Distribución Cloud-Native sin carga al servidor institucional**: Los rasters se publican como **Cloud-Optimized GeoTIFF (COG)** y paquetes `.zip` (COG + ficha ISO 19115 en PDF), y las capas vectoriales INAB (sin PII) se empaquetan mensualmente como **PMTiles** en **Cloudflare R2**. Los visores en **MapLibre GL JS 5** se sirven desde **Cloudflare Workers** protegidos con `CSP frame-ancestors` para integrarse únicamente en **ArcGIS Experience Builder**.
 
 ---
 
 ## Librerías y Tecnologías Utilizadas
 
-Siguiendo el esquema técnico de reproductibilidad científica, a continuación se detallan las principales librerías utilizadas en la plataforma:
-
-| Librería / Componente | Descripción |
+| Librería / Tecnología | Descripción |
 | :-------------------- | :---------- |
-| [**earthengine-api**](https://developers.google.com/earth-engine) | API cliente oficial de Google Earth Engine en Python para consulta, procesamiento distribuido y exportación de teselas climáticas. |
-| [**Leaflet**](https://leafletjs.com/) | Biblioteca JavaScript de código abierto para mapas interactivos ligeros y adaptables a dispositivos móviles. |
-| [**Esri Leaflet**](https://esri.github.io/esri-leaflet/) | Complemento para Leaflet que permite consumir directamente servicios REST de ArcGIS (FeatureLayers, MapServers y renderizadores oficiales). |
-| [**Leaflet Velocity**](https://github.com/onursimsek/leaflet-velocity) | Motor de renderizado en Canvas para visualización fluida y animada de campos vectoriales de dirección y velocidad de viento. |
-| [**Requests**](https://requests.readthedocs.io/) | Cliente HTTP para Python utilizado en la ingesta concurrente de APIs meteorológicas mediante `concurrent.futures`. |
-| [**OGC GeoPackage & SpatiaLite**](https://www.geopackage.org/) | Estándar abierto geoespacial basado en SQLite para almacenamiento atómico y preservación histórica de mediciones meteorológicas. |
-| [**FontAwesome 6**](https://fontawesome.com/) | Conjunto iconográfico para la señalética meteorológica, controles de capas y botones de acción rápida. |
+| [**NumPy / SciPy / Shapely**](https://scipy.org/) | Cálculo matricial, interpolación espacial, Regresión-Kriging, disuelto geométrico y estadística climática. |
+| [**Rasterio & COG**](https://rasterio.readthedocs.io/) | Lectura/escritura geoespacial, reproyección WGS84 ↔ GTM (IGN) y generación de Cloud-Optimized GeoTIFFs (`512×512` + pirámides). |
+| [**climate-indices**](https://climate-indices.readthedocs.io/) | Cálculo estandarizado de índices de sequía **SPI** y **SPEI** (3, 6 y 12 meses) según directrices OMM. |
+| [**Requests**](https://requests.readthedocs.io/) | Ingesta HTTP concurrente de datos meteorológicos globales, APIs de estaciones y servicios REST. |
+| [**MapLibre GL JS 5**](https://maplibre.org/) | Motor WebGL en GPU para visualización fluida de rasters, vectores PMTiles y controles responsivos en los visores operativos. |
+| [**PMTiles**](https://protomaps.com/docs/pmtiles) | Formato único de teselas vectoriales servidas por rangos HTTP desde Cloudflare R2 (cero consultas directas al servidor ArcGIS Enterprise). |
+| [**Cloudflare R2 & Workers**](https://developers.cloudflare.com/) | Almacenamiento de objetos compatible con S3 (sin cargos por egreso) y despliegue estático de alta concurrencia desde repositorio privado. |
+| [**Playwright & Matplotlib**](https://playwright.dev/python/) | Generación automatizada de fichas ISO 19115 en PDF, boletín quincenal y gráficos científicos de alta resolución (300 DPI). |
 
 ---
 
 ## Requisitos y Configuración Local
 
-Para replicar o ejecutar los scripts de procesamiento en un entorno local:
+Para explorar o reproducir los scripts científicos de procesamiento en un entorno local:
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/sig-inab/Monitoreo_climatico_Forestal.git
-cd Monitoreo_climatico_Forestal
+git clone https://github.com/sig-inab/AstrOnium-Metodologia.git
+cd AstrOnium-Metodologia
 
 # 2. Crear y activar entorno virtual
 python3 -m venv .venv
 source .venv/bin/activate
 
-# 3. Instalar dependencias requeridas
-pip install earthengine-api requests
+# 3. Instalar dependencias científicas
+pip install -r requirements.txt
 
-# 4. Configurar credenciales de Google Earth Engine
-export GEE_SERVICE_ACCOUNT_KEY='{"type": "service_account", ...}'
+# 4. Variables de entorno opcionales (nunca incluidas en el código)
+export CDSAPI_KEY="<TU_API_KEY_COPERNICUS_CDS>"
+export CDSE_ACCESS_KEY="<TU_ACCESS_KEY_CDSE>"
+export CDSE_SECRET_KEY="<TU_SECRET_KEY_CDSE>"
+export OWNCLOUD_CONFIG="<JSON_WEBDAV_INSTITUCIONAL>"
+export OWNCLOUD_CLIMA_CONFIG="<JSON_WEBDAV_CLIMA>"
+export ARCGIS_PORTAL_USER="<USUARIO_PORTAL>"
+export ARCGIS_PORTAL_PASSWORD="<CLAVE_PORTAL>"
 
-# 5. Ejecutar la actualización diaria
-python scripts/update_daily_gee.py
-python scripts/harvest_anacafe_daily.py
+# 5. Ejecutar los módulos de procesamiento o validación
+python scripts/update_daily_monitoring.py
+python scripts/update_monthly_climatology.py
+python scripts/update_insivumeh_susceptibilidad.py --max-days 15
+python scripts/validate_layers_accuracy.py
 ```
 
 ---
 
-## Módulos de Soporte y Skills del Proyecto
-
-El repositorio incorpora una suite de **11 skills especializados** en la carpeta [`skills/`](./skills) para garantizar la calidad del software y el análisis geoespacial:
-
-* **Teledetección**: `radar-satellite-analysis`, `noaa-radar-satellite-fetching`, `nexrad-radar-visualization`.
-* **Ingeniería de Datos**: `data-engineering-data-pipeline`, `python-performance-optimization`, `python-testing-patterns`.
-* **CI/CD y DevOps**: `github-actions-debugger`, `github-actions-advanced`.
-* **Cartografía y UX**: `command-center-ui`, `dashboard-design`.
-* **Seguridad de Despliegue**: `client-secret-exposure-audit`.
-
----
 
 ## Créditos y Administración Institucional
 
